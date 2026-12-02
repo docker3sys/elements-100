@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" rx="24" fill="#1a2233"/>
+  <rect x="12" y="12" width="576" height="376" rx="18" fill="none" stroke="#b06ae0" stroke-width="6"/>
+  <text x="40" y="78" font-family="Segoe UI, Arial, sans-serif" font-size="44" fill="#b06ae0" font-weight="700">36</text>
+  <text x="300" y="245" font-family="Segoe UI, Arial, sans-serif" font-size="150" fill="#b06ae0" font-weight="700" text-anchor="middle">Kr</text>
+  <text x="300" y="320" font-family="Segoe UI, Arial, sans-serif" font-size="40" fill="#9aa7c4" text-anchor="middle">Криптон</text>
+</svg>

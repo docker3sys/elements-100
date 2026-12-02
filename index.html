@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Менделеев 2.0 — интерактивный справочник 100 химических элементов</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <h1>Менделеев <span class="accent">2.0</span></h1>
+    <p class="subtitle">100 химических элементов: таблица, физические свойства, викторина. Собрано иерархией из 332 субагентов</p>
+    <div class="controls">
+      <div class="view-toggle" role="tablist">
+        <button id="view-grid" class="vt-btn active">Карточки</button>
+        <button id="view-table" class="vt-btn">Таблица Менделеева</button>
+      </div>
+      <button id="quiz-open" class="quiz-btn">🎲 Викторина</button>
+    </div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Поиск: название, символ, номер, открыватель…" autocomplete="off">
+      <select id="sort" title="Сортировка">
+        <option value="z">По номеру</option>
+        <option value="mass">По атомной массе</option>
+        <option value="density">По плотности</option>
+        <option value="melt">По температуре плавления</option>
+        <option value="name">По названию А→Я</option>
+      </select>
+    </div>
+    <div id="filters" class="filters"></div>
+    <div id="count" class="count"></div>
+  </div>
+</header>
+
+<main id="grid" class="grid"></main>
+
+<section id="ptable-wrap" class="ptable-wrap hidden">
+  <div id="ptable" class="ptable-scroll"></div>
+  <div id="legend" class="legend"></div>
+</section>
+
+<div id="modal" class="modal hidden" aria-hidden="true">
+  <div class="modal-backdrop" id="modal-backdrop"></div>
+  <div class="modal-card" role="dialog" aria-modal="true">
+    <button id="modal-close" class="modal-close" aria-label="Закрыть">✕</button>
+    <div class="modal-media">
+      <img id="m-img" alt="">
+      <div id="m-cap" class="modal-caption"></div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-head">
+        <span id="m-z" class="z-badge"></span>
+        <h2 id="m-name"></h2>
+        <span id="m-cat" class="badge"></span>
+      </div>
+      <div id="m-props" class="props"></div>
+      <dl class="details">
+        <div><dt>Открытие</dt><dd id="m-disc"></dd></div>
+        <div><dt>Применение</dt><dd id="m-uses"></dd></div>
+        <div><dt>Интересный факт</dt><dd id="m-fact"></dd></div>
+      </dl>
+      <div id="m-source" class="source"></div>
+    </div>
+  </div>
+</div>
+
+<div id="quiz" class="quiz hidden">
+  <div class="quiz-card">
+    <button id="quiz-close" class="modal-close" aria-label="Закрыть">✕</button>
+    <div id="quiz-body"></div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

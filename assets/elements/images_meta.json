@@ -1,0 +1,590 @@
+{
+  "1": {
+    "file": "Hydrogen_discharge_tube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Hydrogen",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Hydrogen_discharge_tube.jpg",
+    "desc": "Chemical element with atomic number 1 (H)"
+  },
+  "2": {
+    "file": "Helium_discharge_tube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Helium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Helium_discharge_tube.jpg",
+    "desc": "Chemical element with atomic number 2 (He)"
+  },
+  "3": {
+    "file": "Purified_lithium_in_an_ampoule_under_argon%2C_dark_background.png",
+    "article": "https://en.wikipedia.org/wiki/Lithium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Purified_lithium_in_an_ampoule_under_argon%252C_dark_background.png",
+    "desc": "Chemical element with atomic number 3 (Li)"
+  },
+  "4": {
+    "file": "Be-140g.jpg",
+    "article": "https://en.wikipedia.org/wiki/Beryllium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Be-140g.jpg",
+    "desc": "Chemical element with atomic number 4 (Be)"
+  },
+  "5": {
+    "file": "Boron_R105.jpg",
+    "article": "https://en.wikipedia.org/wiki/Boron",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Boron_R105.jpg",
+    "desc": "Chemical element with atomic number 5 (B)"
+  },
+  "6": {
+    "file": "Graphite-and-diamond-with-scale.jpg",
+    "article": "https://en.wikipedia.org/wiki/Carbon",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Graphite-and-diamond-with-scale.jpg",
+    "desc": "Chemical element with atomic number 6 (C)"
+  },
+  "7": {
+    "file": "Fluessiger_Stickstoff.jpg",
+    "article": "https://en.wikipedia.org/wiki/Nitrogen",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Fluessiger_Stickstoff.jpg",
+    "desc": "Chemical element with atomic number 7 (N)"
+  },
+  "8": {
+    "file": "Liquid_oxygen_in_a_beaker_%28cropped_and_retouched%29.jpg",
+    "article": "https://en.wikipedia.org/wiki/Oxygen",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Liquid_oxygen_in_a_beaker_%2528cropped_and_retouched%2529.jpg",
+    "desc": "Chemical element with atomic number 8 (O)"
+  },
+  "9": {
+    "file": "Fluoro_liquido_a_-196%C2%B0C_1.jpg",
+    "article": "https://en.wikipedia.org/wiki/Fluorine",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Fluoro_liquido_a_-196%25C2%25B0C_1.jpg",
+    "desc": "Chemical element with atomic number 9 (F)"
+  },
+  "10": {
+    "file": "Neon_discharge_tube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Neon",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Neon_discharge_tube.jpg",
+    "desc": "Chemical element with atomic number 10 (Ne)"
+  },
+  "11": {
+    "file": "Na_%28Sodium%29.jpg",
+    "article": "https://en.wikipedia.org/wiki/Sodium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Na_%2528Sodium%2529.jpg",
+    "desc": "Chemical element with atomic number 11 (Na)"
+  },
+  "12": {
+    "file": "CSIRO_ScienceImage_2893_Crystalised_magnesium.jpg",
+    "article": "https://en.wikipedia.org/wiki/Magnesium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2893_Crystalised_magnesium.jpg",
+    "desc": "Chemical element with atomic number 12 (Mg)"
+  },
+  "13": {
+    "file": "Aluminium-4.jpg",
+    "article": "https://en.wikipedia.org/wiki/Aluminium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Aluminium-4.jpg",
+    "desc": "Chemical element with atomic number 13 (Al)"
+  },
+  "14": {
+    "file": "A_piece_of_zone_refined_silicon.JPG",
+    "article": "https://en.wikipedia.org/wiki/Silicon",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:A_piece_of_zone_refined_silicon.JPG",
+    "desc": "Chemical element with atomic number 14 (Si)"
+  },
+  "15": {
+    "file": "Phosphor_rot.jpg",
+    "article": "https://en.wikipedia.org/wiki/Phosphorus",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Phosphor_rot.jpg",
+    "desc": "Chemical element with atomic number 15 (P)"
+  },
+  "16": {
+    "file": "Sulfur_-_El_Desierto_mine%2C_San_Pablo_de_Napa%2C_Daniel_Campos_Province%2C_Potos%C3%AD%2C_Bolivia.jpg",
+    "article": "https://en.wikipedia.org/wiki/Sulfur",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Sulfur_-_El_Desierto_mine%252C_San_Pablo_de_Napa%252C_Daniel_Campos_Province%252C_Potos%25C3%25AD%252C_Bolivia.jpg",
+    "desc": "Chemical element with atomic number 16 (S)"
+  },
+  "17": {
+    "file": "Chlorine_in_bottle.jpg",
+    "article": "https://en.wikipedia.org/wiki/Chlorine",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Chlorine_in_bottle.jpg",
+    "desc": "Chemical element with atomic number 17 (Cl)"
+  },
+  "18": {
+    "file": "Argon_discharge_tube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Argon",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Argon_discharge_tube.jpg",
+    "desc": "Chemical element with atomic number 18 (Ar)"
+  },
+  "19": {
+    "file": "Potassium-2.jpg",
+    "article": "https://en.wikipedia.org/wiki/Potassium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Potassium-2.jpg",
+    "desc": "Chemical element with atomic number 19 (K)"
+  },
+  "20": {
+    "file": "Calcium_crystals_in_ampoule_cropped.jpg",
+    "article": "https://en.wikipedia.org/wiki/Calcium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Calcium_crystals_in_ampoule_cropped.jpg",
+    "desc": "Chemical element with atomic number 20 (Ca)"
+  },
+  "21": {
+    "file": "Scandium_sublimed_dendritic_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Scandium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Scandium_sublimed_dendritic_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 21 (Sc)"
+  },
+  "22": {
+    "file": "Titan-crystal_bar.JPG",
+    "article": "https://en.wikipedia.org/wiki/Titanium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Titan-crystal_bar.JPG",
+    "desc": "Chemical element with atomic number 22 (Ti)"
+  },
+  "23": {
+    "file": "Vanadium_crystal_bar_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Vanadium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Vanadium_crystal_bar_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 23 (V)"
+  },
+  "24": {
+    "file": "Chromium_crystals_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Chromium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Chromium_crystals_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 24 (Cr)"
+  },
+  "25": {
+    "file": "Manganese_electrolytic_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Manganese",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Manganese_electrolytic_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 25 (Mn)"
+  },
+  "26": {
+    "file": "Iron_electrolytic_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Iron",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Iron_electrolytic_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 26 (Fe)"
+  },
+  "27": {
+    "file": "Kobalt_electrolytic_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Cobalt",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Kobalt_electrolytic_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 27 (Co)"
+  },
+  "28": {
+    "file": "Nickel_electrolytic_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Nickel",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Nickel_electrolytic_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 28 (Ni)"
+  },
+  "29": {
+    "file": "NatCopper.jpg",
+    "article": "https://en.wikipedia.org/wiki/Copper",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:NatCopper.jpg",
+    "desc": "Chemical element with atomic number 29 (Cu)"
+  },
+  "30": {
+    "file": "Zinc_fragment_sublimed_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Zinc",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Zinc_fragment_sublimed_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 30 (Zn)"
+  },
+  "31": {
+    "file": "Gallium_bar_cracked_open_to_show_crystal_structure_with_scale_1.png",
+    "article": "https://en.wikipedia.org/wiki/Gallium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Gallium_bar_cracked_open_to_show_crystal_structure_with_scale_1.png",
+    "desc": "Chemical element with atomic number 31 (Ga)"
+  },
+  "32": {
+    "file": "Polycrystalline-germanium.jpg",
+    "article": "https://en.wikipedia.org/wiki/Germanium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Polycrystalline-germanium.jpg",
+    "desc": "Chemical element with atomic number 32 (Ge)"
+  },
+  "33": {
+    "file": "Arsen_1a.jpg",
+    "article": "https://en.wikipedia.org/wiki/Arsenic",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Arsen_1a.jpg",
+    "desc": "Chemical element with atomic number 33 (As)"
+  },
+  "34": {
+    "file": "SeBlackRed.jpg",
+    "article": "https://en.wikipedia.org/wiki/Selenium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:SeBlackRed.jpg",
+    "desc": "Chemical element with atomic number 34 (Se)"
+  },
+  "35": {
+    "file": "Bromine_vial_in_acrylic_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Bromine",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Bromine_vial_in_acrylic_cube.jpg",
+    "desc": "Chemical element with atomic number 35 (Br)"
+  },
+  "36": {
+    "file": "Krypton_discharge_tube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Krypton",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Krypton_discharge_tube.jpg",
+    "desc": "Chemical element with atomic number 36 (Kr)"
+  },
+  "37": {
+    "file": "Rubidium_crystal.jpg",
+    "article": "https://en.wikipedia.org/wiki/Rubidium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Rubidium_crystal.jpg",
+    "desc": "Chemical element with atomic number 37 (Rb)"
+  },
+  "38": {
+    "file": "Strontium_dome.jpg",
+    "article": "https://en.wikipedia.org/wiki/Strontium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Strontium_dome.jpg",
+    "desc": "Chemical element with atomic number 38 (Sr)"
+  },
+  "39": {
+    "file": "Yttrium_sublimed_dendritic_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Yttrium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Yttrium_sublimed_dendritic_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 39 (Y)"
+  },
+  "40": {
+    "file": "Zirconium_crystal_bar_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Zirconium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Zirconium_crystal_bar_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 40 (Zr)"
+  },
+  "41": {
+    "file": "Niobium_crystals_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Niobium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Niobium_crystals_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 41 (Nb)"
+  },
+  "42": {
+    "file": "Molybdenum_crystaline_fragment_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Molybdenum",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Molybdenum_crystaline_fragment_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 42 (Mo)"
+  },
+  "43": {
+    "file": "Technetium-sample-cropped.jpg",
+    "article": "https://en.wikipedia.org/wiki/Technetium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Technetium-sample-cropped.jpg",
+    "desc": "Chemical element with atomic number 43 (Tc)"
+  },
+  "44": {
+    "file": "Ruthenium_a_half_bar.jpg",
+    "article": "https://en.wikipedia.org/wiki/Ruthenium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Ruthenium_a_half_bar.jpg",
+    "desc": "Chemical element with atomic number 44 (Ru)"
+  },
+  "45": {
+    "file": "Rhodium_powder_pressed_melted.jpg",
+    "article": "https://en.wikipedia.org/wiki/Rhodium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Rhodium_powder_pressed_melted.jpg",
+    "desc": "Chemical element with atomic number 45 (Rh)"
+  },
+  "46": {
+    "file": "Palladium_%2846_Pd%29.jpg",
+    "article": "https://en.wikipedia.org/wiki/Palladium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Palladium_%252846_Pd%2529.jpg",
+    "desc": "Chemical element with atomic number 46 (Pd)"
+  },
+  "47": {
+    "file": "Silver_crystal.jpg",
+    "article": "https://en.wikipedia.org/wiki/Silver",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Silver_crystal.jpg",
+    "desc": "Chemical element with atomic number 47 (Ag)"
+  },
+  "48": {
+    "file": "Cadmium-crystal_bar.jpg",
+    "article": "https://en.wikipedia.org/wiki/Cadmium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Cadmium-crystal_bar.jpg",
+    "desc": "Chemical element with atomic number 48 (Cd)"
+  },
+  "49": {
+    "file": "Indium.jpg",
+    "article": "https://en.wikipedia.org/wiki/Indium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Indium.jpg",
+    "desc": ""
+  },
+  "50": {
+    "file": "Sn-Alpha-Beta.jpg",
+    "article": "https://en.wikipedia.org/wiki/Tin",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Sn-Alpha-Beta.jpg",
+    "desc": "Chemical element with atomic number 50 (Sn)"
+  },
+  "51": {
+    "file": "Antimony-4.jpg",
+    "article": "https://en.wikipedia.org/wiki/Antimony",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Antimony-4.jpg",
+    "desc": "Chemical element with atomic number 51 (Sb)"
+  },
+  "52": {
+    "file": "Tellurium2.jpg",
+    "article": "https://en.wikipedia.org/wiki/Tellurium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Tellurium2.jpg",
+    "desc": "Chemical element with atomic number 52 (Te)"
+  },
+  "53": {
+    "file": "Sample_of_iodine.jpg",
+    "article": "https://en.wikipedia.org/wiki/Iodine",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Sample_of_iodine.jpg",
+    "desc": "Chemical element with atomic number 53 (I)"
+  },
+  "54": {
+    "file": "Xenon_discharge_tube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Xenon",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Xenon_discharge_tube.jpg",
+    "desc": "Chemical element with atomic number 54 (Xe)"
+  },
+  "55": {
+    "file": "Cesium.jpg",
+    "article": "https://en.wikipedia.org/wiki/Caesium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Cesium.jpg",
+    "desc": "Chemical element with atomic number 55 (Cs)"
+  },
+  "56": {
+    "file": "Barium_dome.jpg",
+    "article": "https://en.wikipedia.org/wiki/Barium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Barium_dome.jpg",
+    "desc": "Chemical element with atomic number 56 (Ba)"
+  },
+  "57": {
+    "file": "Lanthanum-2.jpg",
+    "article": "https://en.wikipedia.org/wiki/Lanthanum",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Lanthanum-2.jpg",
+    "desc": "Chemical element with atomic number 57 (La)"
+  },
+  "58": {
+    "file": "Cerium2.jpg",
+    "article": "https://en.wikipedia.org/wiki/Cerium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Cerium2.jpg",
+    "desc": "Chemical element with atomic number 58 (Ce)"
+  },
+  "59": {
+    "file": "Praseodymium.jpg",
+    "article": "https://en.wikipedia.org/wiki/Praseodymium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Praseodymium.jpg",
+    "desc": "Chemical element with atomic number 59 (Pr)"
+  },
+  "60": {
+    "file": "Ultrapure_neodymium_under_argon%2C_5_grams.jpg",
+    "article": "https://en.wikipedia.org/wiki/Neodymium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Ultrapure_neodymium_under_argon%252C_5_grams.jpg",
+    "desc": "Chemical element with atomic number 60 (Nd)"
+  },
+  "61": {
+    "error": "no real photo"
+  },
+  "62": {
+    "file": "Samarium-2.jpg",
+    "article": "https://en.wikipedia.org/wiki/Samarium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Samarium-2.jpg",
+    "desc": "Chemical element with atomic number 62 (Sm)"
+  },
+  "63": {
+    "file": "Europium.jpg",
+    "article": "https://en.wikipedia.org/wiki/Europium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Europium.jpg",
+    "desc": "Chemical element with atomic number 63 (Eu)"
+  },
+  "64": {
+    "file": "Gadolinium-4.jpg",
+    "article": "https://en.wikipedia.org/wiki/Gadolinium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Gadolinium-4.jpg",
+    "desc": ""
+  },
+  "65": {
+    "file": "Terbium-2.jpg",
+    "article": "https://en.wikipedia.org/wiki/Terbium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Terbium-2.jpg",
+    "desc": "Chemical element with atomic number 65 (Tb)"
+  },
+  "66": {
+    "file": "Dy_chips.jpg",
+    "article": "https://en.wikipedia.org/wiki/Dysprosium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Dy_chips.jpg",
+    "desc": "Chemical element with atomic number 66 (Dy)"
+  },
+  "67": {
+    "file": "Holmium2.jpg",
+    "article": "https://en.wikipedia.org/wiki/Holmium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Holmium2.jpg",
+    "desc": "Chemical element with atomic number 67 (Ho)"
+  },
+  "68": {
+    "file": "Erbium_%2868_Er%29.jpg",
+    "article": "https://en.wikipedia.org/wiki/Erbium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Erbium_%252868_Er%2529.jpg",
+    "desc": "Chemical element with atomic number 68 (Er)"
+  },
+  "69": {
+    "file": "Thulium_sublimed_dendritic_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Thulium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Thulium_sublimed_dendritic_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 69 (Tm)"
+  },
+  "70": {
+    "file": "Ytterbium-3.jpg",
+    "article": "https://en.wikipedia.org/wiki/Ytterbium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Ytterbium-3.jpg",
+    "desc": "Chemical element with atomic number 70 (Yb)"
+  },
+  "71": {
+    "file": "Lutetium_sublimed_dendritic_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Lutetium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Lutetium_sublimed_dendritic_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 71 (Lu)"
+  },
+  "72": {
+    "file": "Hafnium crystal.jpg",
+    "article": "",
+    "imagePage": "https://commons.wikimedia.org/wiki/File%3AHafnium%20crystal.jpg",
+    "desc": ""
+  },
+  "73": {
+    "file": "Tantalum_single_crystal_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Tantalum",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Tantalum_single_crystal_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 73 (Ta)"
+  },
+  "74": {
+    "file": "Wolfram_evaporated_crystals_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Tungsten",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Wolfram_evaporated_crystals_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 74 (W)"
+  },
+  "75": {
+    "file": "Rhenium_single_crystal_bar_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Rhenium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Rhenium_single_crystal_bar_and_1cm3_cube.jpg",
+    "desc": ""
+  },
+  "76": {
+    "file": "Osmium_crystals.jpg",
+    "article": "https://en.wikipedia.org/wiki/Osmium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Osmium_crystals.jpg",
+    "desc": ""
+  },
+  "77": {
+    "file": "Iridium_%2877_Ir%29_%28cropped%29.jpg",
+    "article": "https://en.wikipedia.org/wiki/Iridium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Iridium_%252877_Ir%2529_%2528cropped%2529.jpg",
+    "desc": "Chemical element with atomic number 77 (Ir)"
+  },
+  "78": {
+    "file": "Platinum_crystals.jpg",
+    "article": "https://en.wikipedia.org/wiki/Platinum",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Platinum_crystals.jpg",
+    "desc": "Chemical element with atomic number 78 (Pt)"
+  },
+  "79": {
+    "file": "Gold-crystals.jpg",
+    "article": "https://en.wikipedia.org/wiki/Gold",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Gold-crystals.jpg",
+    "desc": "Chemical element with atomic number 79 (Au)"
+  },
+  "80": {
+    "file": "Pouring liquid mercury bionerd.jpg",
+    "article": "",
+    "imagePage": "https://commons.wikimedia.org/wiki/File%3APouring%20liquid%20mercury%20bionerd.jpg",
+    "desc": ""
+  },
+  "81": {
+    "file": "Thallium_pieces_in_ampoule.jpg",
+    "article": "https://en.wikipedia.org/wiki/Thallium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Thallium_pieces_in_ampoule.jpg",
+    "desc": "Chemical element with atomic number 81 (Tl)"
+  },
+  "82": {
+    "file": "Lead_electrolytic_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Lead",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Lead_electrolytic_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 82 (Pb)"
+  },
+  "83": {
+    "file": "Bismuth_crystals_and_1cm3_cube.jpg",
+    "article": "https://en.wikipedia.org/wiki/Bismuth",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Bismuth_crystals_and_1cm3_cube.jpg",
+    "desc": "Chemical element with atomic number 83 (Bi)"
+  },
+  "84": {
+    "file": "Polonium_on_brass_sheet.jpg",
+    "article": "https://en.wikipedia.org/wiki/Polonium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Polonium_on_brass_sheet.jpg",
+    "desc": "Chemical element with atomic number 84 (Po)"
+  },
+  "85": {
+    "file": "Glow_from_a_sample_of_astatine_%28cropped%29.jpg",
+    "article": "https://en.wikipedia.org/wiki/Astatine",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Glow_from_a_sample_of_astatine_%2528cropped%2529.jpg",
+    "desc": "Chemical element with atomic number 85 (At)"
+  },
+  "86": {
+    "file": "Radon-222_tube_cropped.png",
+    "article": "https://en.wikipedia.org/wiki/Radon",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Radon-222_tube_cropped.png",
+    "desc": "Chemical element with atomic number 86 (Rn)"
+  },
+  "87": {
+    "error": "no real photo"
+  },
+  "88": {
+    "file": "Radium226.jpg",
+    "article": "https://en.wikipedia.org/wiki/Radium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Radium226.jpg",
+    "desc": "Chemical element with atomic number 88 (Ra)"
+  },
+  "89": {
+    "file": "Actinium_sample_%2831481701837%29.png",
+    "article": "https://en.wikipedia.org/wiki/Actinium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Actinium_sample_%252831481701837%2529.png",
+    "desc": "Chemical element with atomic number 89 (Ac)"
+  },
+  "90": {
+    "file": "Thorium_sample_0.1g.jpg",
+    "article": "https://en.wikipedia.org/wiki/Thorium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Thorium_sample_0.1g.jpg",
+    "desc": "Chemical element with atomic number 90 (Th)"
+  },
+  "91": {
+    "file": "Protactinium_%28Element_-_91%29_2.jpg",
+    "article": "https://en.wikipedia.org/wiki/Protactinium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Protactinium_%2528Element_-_91%2529_2.jpg",
+    "desc": "Chemical element with atomic number 91 (Pa)"
+  },
+  "92": {
+    "file": "HEUraniumC.jpg",
+    "article": "https://en.wikipedia.org/wiki/Uranium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:HEUraniumC.jpg",
+    "desc": "Chemical element with atomic number 92 (U)"
+  },
+  "93": {
+    "file": "Neptunium_%28Element_-_93%29_3.jpg",
+    "article": "https://en.wikipedia.org/wiki/Neptunium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Neptunium_%2528Element_-_93%2529_3.jpg",
+    "desc": "Chemical element with atomic number 93 (Np)"
+  },
+  "94": {
+    "file": "Plutonium_ring.jpg",
+    "article": "https://en.wikipedia.org/wiki/Plutonium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Plutonium_ring.jpg",
+    "desc": "Chemical element with atomic number 94 (Pu)"
+  },
+  "95": {
+    "file": "Americium_microscope.jpg",
+    "article": "https://en.wikipedia.org/wiki/Americium",
+    "imagePage": "https://commons.wikimedia.org/wiki/File:Americium_microscope.jpg",
+    "desc": "Chemical element with atomic number 95 (Am)"
+  },
+  "96": {
+    "error": "no real photo"
+  },
+  "97": {
+    "file": "",
+    "article": "https://en.wikipedia.org/wiki/Berkelium",
+    "imagePage": "",
+    "desc": "Chemical element with atomic number 97 (Bk)"
+  },
+  "98": {
+    "file": "",
+    "article": "https://en.wikipedia.org/wiki/Californium",
+    "imagePage": "",
+    "desc": "Chemical element with atomic number 98 (Cf)"
+  },
+  "99": {
+    "file": "",
+    "article": "https://en.wikipedia.org/wiki/Einsteinium",
+    "imagePage": "",
+    "desc": "Chemical element with atomic number 99 (Es)"
+  },
+  "100": {
+    "error": "no real photo"
+  }
+}
