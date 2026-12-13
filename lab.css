@@ -1,0 +1,133 @@
+#viewer{width:min(920px,94vw);max-width:100%;max-height:min(930px,93dvh);background:#16171a;overflow:hidden;--tone:var(--orange);--pad:32px}
+#viewer[open]{display:flex;flex-direction:column}
+.viewerHead,.viewerActions,.modes,.selector,#viewTitle,.credits,.dataNote,.modelBar,.modelBar>div,.modelBar>span,.heatTop,.steps,.points{display:flex;align-items:center}
+.viewerHead,.modelBar,.heatTop,.points,.dataNote{justify-content:space-between}
+.viewerHead,.modes{flex:none}
+.viewerHead{padding:24px var(--pad) 14px;gap:12px}
+.selector{position:relative;gap:17px}
+.selector select{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+.selector:focus-within{outline:2px solid var(--orange);outline-offset:6px;border-radius:8px}
+.selector .chemical{font-size:30px;transform:none;color:var(--cat);border-color:color-mix(in srgb,var(--cat) 54%,transparent);background:color-mix(in srgb,var(--cat) 7%,transparent)}
+#viewTitle{font-size:30px;gap:12px}
+#viewTitle svg{width:18px;color:var(--muted)}
+.catLabel{margin-top:5px;font-size:13px}
+.viewerActions{gap:9px}
+.viewerActions button,.modelBar button{width:37px;height:37px}
+.viewerActions button svg,.modelBar button svg{width:17px;height:17px}
+.viewerActions .saveIcon{position:static;color:#eee;border:1px solid #fff3;margin-left:10px}
+[data-act=close]{background:#ffffff0b}
+.modes{padding:0 var(--pad);gap:30px;border-bottom:1px solid #ffffff14}
+.modes button{padding:16px 0;position:relative;color:#a6a7af;font-size:14px}
+.modes button[aria-pressed=true]{color:var(--orange)}
+.modes button[aria-pressed=true]::after{content:'';position:absolute;bottom:-1px;width:100%;height:2px;background:var(--orange)}
+.modes button:hover{color:white}
+.modes svg{width:18px;height:18px}
+.viewerBody{overflow:auto;scrollbar-color:#55565c #222327;scrollbar-width:thin;overscroll-behavior:contain}
+.infoBody{padding:var(--pad)}
+.overview{display:grid;grid-template-columns: .94fr 1.06fr;gap:var(--pad)}
+.overview .primary{height:42px;font-size:14px;margin-top:18px}
+.snapshot{background:#101113;border-radius:15px;overflow:hidden;display:grid;place-items:center;min-height:180px;aspect-ratio:1.28}
+.snapshot img{object-fit:contain;max-width:100%;width:100%;height:100%;min-height:0}
+.snapshot img.smallPic{max-width:260px;max-height:230px}
+figcaption{font-size:13px;line-height:1.65;color:#cacbd2;margin-top:12px}
+.credits{align-items:flex-start;flex-direction:column;gap:3px;margin-top:7px}
+.credits a,.dataNote a{color:var(--orange);text-decoration:none;font-size:12px;line-height:1.6}
+.credits a:hover,.dataNote a:hover{text-decoration:underline}
+.credits a+a{color:#abaeb7}
+.credits svg,.dataNote svg{display:inline-block;width:13px;height:13px;vertical-align:-2px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+.facts dt,.config>span,.dataNote span,.note{font-size:12px;color:#a7a8af}
+.facts dd{font-weight:655;font-size:16px;line-height:1.4;margin-top:2px}
+.config{margin-top:15px;border-top:1px solid var(--stroke);padding-top:12px;font-size:14px}
+.config p{word-spacing:3px;line-height:1.6;color:#e5e5ea}
+.story{border-top:1px solid var(--stroke);margin:26px 0;padding-top:24px;display:grid;gap:20px}
+.story h3{font-size:16px;margin-bottom:6px;letter-spacing:-.02em}
+.story p,.pourInfo p:not(.note){font-size:14px;color:#c0c1c9;line-height:1.7;text-wrap:pretty}
+.dataNote{gap:14px;flex-wrap:wrap}
+.stage{background:radial-gradient(ellipse at 50% 42%,color-mix(in srgb,var(--metal) 9%,#101214) 0%,transparent 68%),#0f1012;position:relative;isolation:isolate;border-bottom:1px solid #ffffff14}
+.stage:before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(#ffffff25 .85px,transparent 1px) center/24px 24px;mask-image:radial-gradient(ellipse at center,#0004 25%,#000 60%,transparent);z-index:-1}
+.scene{height:clamp(270px,calc(93dvh - 414px),500px);position:relative}
+.scene canvas{width:100%;height:100%;display:block;touch-action:none}
+.scene canvas:focus-visible{outline-offset:-3px}
+.modelBar{padding:0 var(--pad) 15px;gap:8px;font-size:12px;color:var(--muted)}
+.modelBar>div,.modelBar>span{gap:8px}
+.modelBar button{background:#181a1eb0}
+.modelBar button:hover{background:#222327}
+.pour .modelBar{position:absolute;right:0;top:15px}
+.pour .scene{height:clamp(290px,calc(93dvh - 326px),540px)}
+.heat,.atomInfo,.pourInfo{padding:20px var(--pad) 23px}
+.heatTop{font-size:14px;gap:14px}
+#degrees{font-size:19px;color:var(--orange);font-weight:720}
+.steps{gap:4px;background:#0d0e10;padding:4px;border-radius:12px;margin-left:auto}
+.steps button{border-radius:8px;color:#a5a6ad;font-size:13px;padding:6px 13px}
+.steps button[aria-pressed=true]{background:#323337;color:#fafafa}
+#temperature{appearance:none;display:block;width:100%;height:27px;margin:12px 0 3px;cursor:pointer;background:linear-gradient(to right,#73c2fa 0%,#ffe8b1 41%,#ff7b51 70%,#fa4e3a) no-repeat center/100% 4px;touch-action:pan-y}
+#temperature::-webkit-slider-thumb{appearance:none;width:17px;height:17px;border-radius:50%;background:white;box-shadow:0 0 0 5px #ffffff20,0 1px 5px #0006}
+.points{gap:8px;flex-wrap:wrap;justify-content:flex-start}
+.points button{font-size:12px;padding:5px 10px;background:#ffffff09;color:#c9c9cf;border-radius:7px;font-weight:550}
+.points button[aria-pressed=true],.points button:hover{color:var(--orange);background:#ff895414}
+.note{line-height:1.6;margin-top:12px}
+.atomInfo .facts{grid-template-columns:repeat(4,1fr)}
+.atomInfo .facts div:nth-child(2) dd{color:#ff9367}
+.atomInfo .facts div:nth-child(3) dd{color:#a7bcd8}
+.atomInfo .facts div:nth-child(4) dd{color:#74d7ff}
+.atomInfo>p:not(.note){margin-top:14px;font-size:14px}
+.pourInfo{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 28px}
+.pourInfo>div{max-width:500px}
+.pourInfo b{display:block;font-size:17px;margin-bottom:3px}
+.pourInfo .note{grid-column:1/-1}
+@media(max-width:740px){
+  #viewer{--pad:20px}
+  .overview{grid-template-columns:1fr}
+  .snapshot{max-height:265px;width:100%;aspect-ratio:auto}
+  .snapshot img{max-height:265px}
+  .modes{gap:12px;justify-content:space-between}
+  .modes button{font-size:13px;gap:5px}
+  .viewerHead{padding-top:18px}
+  .selector{gap:11px}
+  .selector .chemical{font-size:25px}
+  #viewTitle{font-size:25px;gap:6px}
+  .heatTop{flex-wrap:wrap;justify-content:flex-start;gap:9px}
+  .viewerActions{gap:6px}.viewerActions button{width:33px;height:33px}.viewerActions .saveIcon{margin:0}
+}
+@media(max-width:570px){
+  #viewer{--pad:16px;width:100%;height:100%;max-height:100dvh;border:0;border-radius:0}
+  .viewerHead{padding-top:max(18px,env(safe-area-inset-top));padding-bottom:10px}
+  .selector .chemical{font-size:21px}
+  #viewTitle{font-size:clamp(18px,5.4vw,25px)}
+  .catLabel{font-size:11px;gap:5px;margin-top:3px}
+  .modes{gap:0}
+  .modes button{flex-direction:column;padding:11px 0;gap:5px;font-size:11.5px;flex:1}
+  .modes svg{width:19px;height:19px}
+  .viewerActions [data-act="prev"],.viewerActions [data-act="next"]{display:none}
+  .viewerBody{flex:1;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom)}
+  .viewerBody>*{flex-shrink:0}
+  .scene,.pour .scene{height:clamp(280px,calc(100dvh - 445px),500px)}
+  .pour .scene{height:clamp(280px,calc(100dvh - 405px),500px)}
+  .pour .modelBar{position:static;justify-content:center;padding-bottom:5px}
+  .modelBar{font-size:11px;padding:0 12px 12px}
+  .modelBar>span{gap:4px}.modelBar>div{gap:5px}
+  .modelBar button{width:35px;height:35px}
+  .modelBar>span svg{width:16px}
+  .heat,.atomInfo,.pourInfo{padding-block:16px}
+  .steps{font-size:12px;flex-basis:100%}.steps button{flex:1}
+  .points{gap:5px}.points button{font-size:11px;padding:5px 8px}
+  .note{font-size:11.5px}
+  .atomInfo .facts{gap:7px}.atomInfo .facts dt{font-size:11px}.facts dd{font-size:15px}
+  .pourInfo{grid-template-columns:1fr;gap:11px}.pourInfo .note{margin:0}
+  .facts{column-gap:12px}.facts dt{font-size:11.5px}
+  .dataNote{padding-bottom:12px}
+  #sources{padding:52px 20px 20px}
+}
+@media(max-width:370px){
+  .modes button{font-size:10px}
+  .modes{padding:0 5px}
+  #viewer{--pad:12px}
+  .viewerHead{gap:5px}
+  .selector{gap:7px}.selector .chemical{font-size:18px}
+  #viewTitle svg{width:12px}
+  .modelBar>span svg{display:none}
+  .modelBar>span{max-width:120px}
+  .atomInfo .facts{grid-template-columns:repeat(2,1fr)}
+}
+

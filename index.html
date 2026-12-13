@@ -1,78 +1,111 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Менделеев 2.0 — интерактивный справочник 100 химических элементов</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Менделеев — интерактивная коллекция 118 элементов</title>
+  <meta name="description" content="Все 118 химических элементов с фотографиями. Исследуйте таблицу Менделеева, вращайте атомы и меняйте температуру в виртуальной лаборатории.">
+  <meta name="theme-color" content="#101113">
+  <link rel="icon" type="image/svg+xml" href="assets/atom.svg">
+  <link rel="preload" as="font" type="font/ttf" href="assets/Manrope.ttf" crossorigin>
+  <link rel="preload" as="image" href="assets/specimens.webp">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="lab.css">
+  <script defer src="data.js"></script>
+  <script defer src="context.js"></script>
+  <script defer src="atom.js"></script>
+  <script defer src="sample.js"></script>
+  <script defer src="pour.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="lab.js"></script>
 </head>
 <body>
-<header class="site-header">
-  <div class="header-inner">
-    <h1>Менделеев <span class="accent">2.0</span></h1>
-    <p class="subtitle">100 химических элементов: таблица, физические свойства, викторина. Собрано иерархией из 332 субагентов</p>
-    <div class="controls">
-      <div class="view-toggle" role="tablist">
-        <button id="view-grid" class="vt-btn active">Карточки</button>
-        <button id="view-table" class="vt-btn">Таблица Менделеева</button>
+  <header class="mast">
+    <div class="wrap bar">
+      <a class="brand" href="./" aria-label="Менделеев, главная"><img src="assets/atom.svg" alt="" width="40" height="40">Менделеев</a>
+      <nav aria-label="Разделы">
+        <button data-view="grid" aria-pressed="true"><i data-icon="grid"></i>Коллекция</button>
+        <button data-view="table" aria-pressed="false"><i data-icon="table"></i>Таблица</button>
+        <button id="openLab"><i data-icon="lab"></i>Лаборатория</button>
+      </nav>
+      <div class="utilities">
+        <label class="search"><i data-icon="search"></i><input id="query" type="search" autocomplete="off" placeholder="Найти элемент" aria-label="Искать по названию, номеру, символу, открывателю"><kbd>/</kbd></label>
+        <button class="onlyMobile round" id="mobileSearch" aria-label="Поиск"><i data-icon="search"></i></button>
+        <button id="saved" class="round" aria-label="Избранное" title="Избранное" aria-pressed="false"><i data-icon="bookmark"></i></button>
       </div>
-      <button id="quiz-open" class="quiz-btn">🎲 Викторина</button>
     </div>
-    <div class="controls">
-      <input id="search" type="search" placeholder="Поиск: название, символ, номер, открыватель…" autocomplete="off">
-      <select id="sort" title="Сортировка">
-        <option value="z">По номеру</option>
-        <option value="mass">По атомной массе</option>
-        <option value="density">По плотности</option>
-        <option value="melt">По температуре плавления</option>
-        <option value="name">По названию А→Я</option>
-      </select>
-    </div>
-    <div id="filters" class="filters"></div>
-    <div id="count" class="count"></div>
-  </div>
-</header>
-
-<main id="grid" class="grid"></main>
-
-<section id="ptable-wrap" class="ptable-wrap hidden">
-  <div id="ptable" class="ptable-scroll"></div>
-  <div id="legend" class="legend"></div>
-</section>
-
-<div id="modal" class="modal hidden" aria-hidden="true">
-  <div class="modal-backdrop" id="modal-backdrop"></div>
-  <div class="modal-card" role="dialog" aria-modal="true">
-    <button id="modal-close" class="modal-close" aria-label="Закрыть">✕</button>
-    <div class="modal-media">
-      <img id="m-img" alt="">
-      <div id="m-cap" class="modal-caption"></div>
-    </div>
-    <div class="modal-body">
-      <div class="modal-head">
-        <span id="m-z" class="z-badge"></span>
-        <h2 id="m-name"></h2>
-        <span id="m-cat" class="badge"></span>
+  </header>
+  <main>
+    <section class="feature" aria-label="Избранные элементы" aria-roledescription="Карусель">
+      <div class="wrap spotlight">
+        <div class="featureCopy">
+          <div class="kicker"><b></b>В фокусе<span></span><span id="featureCategory"></span></div>
+          <div id="featureText" aria-live="polite" aria-atomic="true"></div>
+          <div class="actions">
+            <button id="explore" class="primary"><i data-icon="cube"></i>Изучить в 3D</button>
+            <button class="plain" id="details">Подробнее<i data-icon="arrowUp"></i></button>
+          </div>
+        </div>
+        <div class="exhibit">
+          <canvas id="sky" aria-hidden="true"></canvas>
+          <button class="mineral" id="mineral" aria-label="Изучить образец в 3D"></button>
+        </div>
+        <dl class="spec" id="heroSpec"></dl>
+        <div class="slides">
+          <button class="round" id="prev" aria-label="Предыдущий образец"><i data-icon="left"></i></button>
+          <output id="slideCount"></output>
+          <button class="round" id="next" aria-label="Следующий образец"><i data-icon="right"></i></button>
+        </div>
       </div>
-      <div id="m-props" class="props"></div>
-      <dl class="details">
-        <div><dt>Открытие</dt><dd id="m-disc"></dd></div>
-        <div><dt>Применение</dt><dd id="m-uses"></dd></div>
-        <div><dt>Интересный факт</dt><dd id="m-fact"></dd></div>
-      </dl>
-      <div id="m-source" class="source"></div>
-    </div>
-  </div>
-</div>
-
-<div id="quiz" class="quiz hidden">
-  <div class="quiz-card">
-    <button id="quiz-close" class="modal-close" aria-label="Закрыть">✕</button>
-    <div id="quiz-body"></div>
-  </div>
-</div>
-
-<script src="data.js"></script>
-<script src="app.js"></script>
+    </section>
+    <section id="catalog" class="wrap" aria-labelledby="heading">
+      <div class="tools">
+        <div class="heading"><h2 id="heading">Все элементы</h2><output id="total" aria-live="polite">118</output></div>
+        <div class="filters">
+          <button id="filter" popovertarget="categoryMenu" class="control"><i data-icon="filter"></i><span>Все категории</span><i data-icon="down"></i></button>
+          <div popover id="categoryMenu"></div>
+          <label class="control" id="phaseBox" title="Состояние при 20 °C"><i data-icon="drop"></i><span>Все состояния</span><i data-icon="down"></i>
+            <select id="phase" aria-label="Агрегатное состояние">
+              <option value="">Все состояния</option><option value="твёрдое">Твёрдые</option><option value="жидкое">Жидкие</option><option value="газообразное">Газы</option><option value="неизвестно">Неизвестно</option>
+            </select>
+          </label>
+          <label class="control" id="sortBox"><i data-icon="sort"></i><span>По номеру</span><i data-icon="down"></i>
+            <select id="sort" aria-label="Сортировка">
+              <option value="atomicNumber">По номеру</option><option value="nameRu">По алфавиту</option><option value="atomicMass">По массе</option><option value="density">По плотности</option><option value="meltingPointK">По плавлению</option>
+            </select>
+          </label>
+          <button id="layout" class="control" aria-label="Показать списком" title="Показать списком"><i data-icon="list"></i></button>
+        </div>
+      </div>
+      <div id="chips"></div>
+      <div id="elements"></div>
+      <div id="table" hidden>
+        <div class="legend"></div>
+        <section class="tableLab" aria-label="Состояния при разной температуре">
+          <div class="thermo">
+            <label for="climate">Температура</label><output id="climateT" for="climate">20 °C</output>
+            <button type="button" id="ambient" title="Вернуть 20 °C" aria-label="Вернуть 20 °C"><i data-icon="reset"></i></button>
+            <button type="button" id="colorBy" aria-pressed="false">Цвет по состоянию</button>
+          </div>
+          <input id="climate" type="range" min="-273" max="6000" step="1" value="20" aria-label="Температура всей таблицы в градусах Цельсия">
+          <div id="climateLegend"></div>
+        </section>
+        <div class="scroller" tabindex="0" aria-label="Таблица Менделеева. Прокручивайте вправо, чтобы увидеть все группы"><div id="periodic"></div></div>
+      </div>
+      <div id="empty" hidden><h3>Таких элементов не найдено</h3><button class="primary" data-reset>Сбросить фильтры</button></div>
+      <noscript>Чтобы открыть интерактивную коллекцию, включите JavaScript в браузере.</noscript>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="./"><img src="assets/atom.svg" width="30" height="30" alt="">Менделеев</a>
+    <button id="about">Данные и иллюстрации<i data-icon="info"></i></button><button id="up">Наверх<i data-icon="arrow"></i></button></footer>
+  <dialog id="sources" aria-labelledby="sourceHeading">
+    <button class="round close" aria-label="Закрыть" data-close><i data-icon="x"></i></button>
+    <h2 id="sourceHeading">Об этой коллекции</h2>
+    <p>Порядок элементов и обозначения следуют <a href="https://iupac.org/what-we-do/periodic-table-of-elements/" target="_blank" rel="noopener">таблице IUPAC</a>. Атомные массы округлены. Квадратные скобки обозначают массовое число одного из изотопов. Прочерк означает, что справочного значения нет.</p>
+    <p>Фильтр состояния относится к 20 °C. В цветовой шкале таблицы состояние меняется с температурой при давлении около одной атмосферы. Температуры переходов приближённые. Превращения разных форм одного вещества и ионизация не учитываются. Свойства и история элементов доступны в <a href="https://periodic-table.rsc.org/" target="_blank" rel="noopener">справочнике Королевского химического общества</a>.</p>
+    <p>На обложках есть художественные иллюстрации, созданные с помощью ИИ. Во вкладке «Об элементе» для каждого элемента есть фотография со ссылкой на источник. Если крупного образца нет, снимок показывает историю открытия, соединение или связанный с элементом объект.</p>
+    <p>Трёхмерные модели и переливание служат для наглядности. Масштабы, цвета и движение частиц условны.</p>
+  </dialog>
+  <dialog id="viewer" aria-labelledby="viewTitle"></dialog>
 </body>
 </html>
